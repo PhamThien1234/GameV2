@@ -1,0 +1,808 @@
+fileFormatVersion: 2
+guid: 3f2d53ddd65a27b4a92d283cc30129e7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6887830334324091656
+    second: kong-skill-fix_0
+  - first:
+      213: 7438332676451385858
+    second: kong-skill-fix_1
+  - first:
+      213: 4887216155937632198
+    second: kong-skill-fix_2
+  - first:
+      213: 980247289816218680
+    second: kong-skill-fix_3
+  - first:
+      213: 906197760614852847
+    second: kong-skill-fix_4
+  - first:
+      213: -5907489397245210697
+    second: kong-skill-fix_5
+  - first:
+      213: -1280998262276158178
+    second: kong-skill-fix_6
+  - first:
+      213: -5184420256960460475
+    second: kong-skill-fix_7
+  - first:
+      213: -1168480102751462667
+    second: kong-skill-fix_8
+  - first:
+      213: -6057016000269913296
+    second: kong-skill-fix_9
+  - first:
+      213: -86832969835707646
+    second: kong-skill-fix_10
+  - first:
+      213: -7697764553073740644
+    second: kong-skill-fix_11
+  - first:
+      213: -3219910828746405894
+    second: kong-skill-fix_12
+  - first:
+      213: -7464694527917775981
+    second: kong-skill-fix_13
+  - first:
+      213: 5742123274380124131
+    second: kong-skill-fix_14
+  - first:
+      213: -5007254587011874984
+    second: kong-skill-fix_15
+  - first:
+      213: 4481921621211799276
+    second: kong-skill-fix_16
+  - first:
+      213: 5912263519044133029
+    second: kong-skill-fix_17
+  - first:
+      213: 8920612995347049168
+    second: kong-skill-fix_18
+  - first:
+      213: 1952690154904333176
+    second: kong-skill-fix_19
+  - first:
+      213: -1175010413379865261
+    second: kong-skill-fix_20
+  - first:
+      213: -6330946156910638094
+    second: kong-skill-fix_21
+  - first:
+      213: 7013785577263715210
+    second: kong-skill-fix_22
+  - first:
+      213: -1763401225870680582
+    second: kong-skill-fix_23
+  - first:
+      213: 2142748309552273631
+    second: kong-skill-fix_24
+  - first:
+      213: 3144274288357498864
+    second: kong-skill-fix_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: kong-skill-fix_0
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 852
+        width: 99
+        height: 187
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80b2c8e123d769f50800000000000000
+      internalID: 6887830334324091656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kong-skill-fix_1
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 852
+        width: 101
+        height: 187
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 202c015c8244a3760800000000000000
+      internalID: 7438332676451385858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kong-skill-fix_2
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 852
+        width: 132
+        height: 187
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cf66334331e2d340800000000000000
+      internalID: 4887216155937632198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kong-skill-fix_3
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 852
+        width: 160
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83cf88d67b98a9d00800000000000000
+      internalID: 980247289816218680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kong-skill-fix_4
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 854
+        width: 158
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe8e3b1ef06739c00800000000000000
+      internalID: 906197760614852847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kong-skill-fix_5
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 667
+        width: 148
+        height: 170
+      alignment: 9
+      pivot: {x: 0.5, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bf00d241b1640ea0800000000000000
+      internalID: -5907489397245210697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kong-skill-fix_6
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 723
+        width: 6
+        height: 5
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1d03231edaf83ee0800000000000000
+      internalID: -1280998262276158178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kong-skill-fix_7
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 667
+        width: 173
+        height: 170
+      alignment: 9
+      pivot: {x: 0.5, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54948899e3d3d08b0800000000000000
+      internalID: -5184420256960460475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kong-skill-fix_8
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 667
+        width: 183
+        height: 170
+      alignment: 9
+      pivot: {x: 0.5, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fa13649989b8cfe0800000000000000
+      internalID: -1168480102751462667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kong-skill-fix_9
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 667
+        width: 187
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 033fd090a0821fba0800000000000000
+      internalID: -6057016000269913296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kong-skill-fix_10
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 667
+        width: 189
+        height: 169
+      alignment: 9
+      pivot: {x: 0.5, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 203862ebfd18bcef0800000000000000
+      internalID: -86832969835707646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kong-skill-fix_11
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 474
+        width: 186
+        height: 178
+      alignment: 9
+      pivot: {x: 0.55, y: 0.58}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9432796ceb0c2590800000000000000
+      internalID: -7697764553073740644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kong-skill-fix_12
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 474
+        width: 192
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.55}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af7032c39249053d0800000000000000
+      internalID: -3219910828746405894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kong-skill-fix_13
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 474
+        width: 194
+        height: 188
+      alignment: 9
+      pivot: {x: 0.5, y: 0.55}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 393a8a260e3186890800000000000000
+      internalID: -7464694527917775981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kong-skill-fix_14
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 474
+        width: 207
+        height: 188
+      alignment: 9
+      pivot: {x: 0.55, y: 0.55}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ef1ee9e1be10bf40800000000000000
+      internalID: 5742123274380124131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kong-skill-fix_15
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 474
+        width: 215
+        height: 186
+      alignment: 9
+      pivot: {x: 0.5, y: 0.55}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85f36319b78a28ab0800000000000000
+      internalID: -5007254587011874984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kong-skill-fix_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 252
+        width: 203
+        height: 207
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceed87fd7fbf23e30800000000000000
+      internalID: 4481921621211799276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kong-skill-fix_17
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 252
+        width: 223
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a0602798549c0250800000000000000
+      internalID: 5912263519044133029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kong-skill-fix_18
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 250
+        width: 217
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0.49}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dae46e71426ccb70800000000000000
+      internalID: 8920612995347049168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kong-skill-fix_19
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 252
+        width: 225
+        height: 212
+      alignment: 9
+      pivot: {x: 0.5, y: 0.49}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87ba97f9959591b10800000000000000
+      internalID: 1952690154904333176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kong-skill-fix_20
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 252
+        width: 228
+        height: 209
+      alignment: 9
+      pivot: {x: 0.5, y: 0.49}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 355bb17214681bfe0800000000000000
+      internalID: -1175010413379865261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kong-skill-fix_21
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 5
+        width: 204
+        height: 212
+      alignment: 9
+      pivot: {x: 0.5, y: 0.49}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fb87395306f328a0800000000000000
+      internalID: -6330946156910638094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kong-skill-fix_22
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 7
+        width: 222
+        height: 214
+      alignment: 9
+      pivot: {x: 0.5, y: 0.49}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a83df8762d8f55160800000000000000
+      internalID: 7013785577263715210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kong-skill-fix_23
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 0
+        width: 229
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.49}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afd5d7f8de32787e0800000000000000
+      internalID: -1763401225870680582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kong-skill-fix_24
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 5
+        width: 240
+        height: 223
+      alignment: 9
+      pivot: {x: 0.5, y: 0.49}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd89ee91c329cbd10800000000000000
+      internalID: 2142748309552273631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kong-skill-fix_25
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 5
+        width: 241
+        height: 221
+      alignment: 9
+      pivot: {x: 0.5, y: 0.49}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ff51f16ec4b2ab20800000000000000
+      internalID: 3144274288357498864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 9ef598e460810b5408717ce748226852
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      kong-skill-fix_0: 6887830334324091656
+      kong-skill-fix_1: 7438332676451385858
+      kong-skill-fix_10: -86832969835707646
+      kong-skill-fix_11: -7697764553073740644
+      kong-skill-fix_12: -3219910828746405894
+      kong-skill-fix_13: -7464694527917775981
+      kong-skill-fix_14: 5742123274380124131
+      kong-skill-fix_15: -5007254587011874984
+      kong-skill-fix_16: 4481921621211799276
+      kong-skill-fix_17: 5912263519044133029
+      kong-skill-fix_18: 8920612995347049168
+      kong-skill-fix_19: 1952690154904333176
+      kong-skill-fix_2: 4887216155937632198
+      kong-skill-fix_20: -1175010413379865261
+      kong-skill-fix_21: -6330946156910638094
+      kong-skill-fix_22: 7013785577263715210
+      kong-skill-fix_23: -1763401225870680582
+      kong-skill-fix_24: 2142748309552273631
+      kong-skill-fix_25: 3144274288357498864
+      kong-skill-fix_3: 980247289816218680
+      kong-skill-fix_4: 906197760614852847
+      kong-skill-fix_5: -5907489397245210697
+      kong-skill-fix_6: -1280998262276158178
+      kong-skill-fix_7: -5184420256960460475
+      kong-skill-fix_8: -1168480102751462667
+      kong-skill-fix_9: -6057016000269913296
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

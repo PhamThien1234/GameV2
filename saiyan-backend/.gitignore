@@ -1,0 +1,36 @@
+# ==========================================
+# .gitignore cho Saiyan Backend
+# ==========================================
+# QUAN TRỌNG: Các file dưới đây KHÔNG được đưa lên Git
+# vì chứa thông tin bí mật (mật khẩu, key, v.v.)
+
+# ----- Maven build output -----
+target/
+*.jar
+*.war
+*.class
+
+# ----- Application configs có thể chứa thông tin bí mật -----
+# File dev chứa mật khẩu MySQL thật → không commit
+application.properties
+# File prod luôn dùng biến môi trường nhưng cũng không commit để an toàn
+application-prod.properties
+
+# GHI CHÚ: Chỉ commit file application-TEMPLATE.properties
+# để người dùng khác biết cần cấu hình những gì
+
+# ----- IDE files -----
+.idea/
+*.iml
+.vscode/
+*.classpath
+*.project
+.settings/
+
+# ----- OS files -----
+.DS_Store
+Thumbs.db
+
+# ----- Logs -----
+*.log
+logs/

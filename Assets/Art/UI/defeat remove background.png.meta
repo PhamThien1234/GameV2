@@ -1,0 +1,650 @@
+fileFormatVersion: 2
+guid: 6e99e02df2676234c9cae46c2ef5a39b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7195582750600277722
+    second: defeat remove background_0
+  - first:
+      213: 4440600452665013816
+    second: defeat remove background_1
+  - first:
+      213: -7403871232575313016
+    second: defeat remove background_2
+  - first:
+      213: -5403979549237761118
+    second: defeat remove background_3
+  - first:
+      213: -6380393123254627855
+    second: defeat remove background_4
+  - first:
+      213: 6740742382108394056
+    second: defeat remove background_5
+  - first:
+      213: -8265101301198353127
+    second: defeat remove background_6
+  - first:
+      213: 4250011237839104418
+    second: defeat remove background_7
+  - first:
+      213: -6679710053122147360
+    second: defeat remove background_8
+  - first:
+      213: -9092737346460510174
+    second: defeat remove background_9
+  - first:
+      213: 3514617925394979236
+    second: defeat remove background_10
+  - first:
+      213: 8998659439176857883
+    second: defeat remove background_11
+  - first:
+      213: 2951447554399571336
+    second: defeat remove background_12
+  - first:
+      213: 1880740040538831211
+    second: defeat remove background_13
+  - first:
+      213: 1253261528797136645
+    second: defeat remove background_14
+  - first:
+      213: 6133764105546030106
+    second: defeat remove background_15
+  - first:
+      213: 9182822349316677988
+    second: defeat remove background_16
+  - first:
+      213: -4580775245300211604
+    second: defeat remove background_17
+  - first:
+      213: 1042612024671587598
+    second: defeat remove background_18
+  - first:
+      213: 3166007042375888454
+    second: defeat remove background_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: defeat remove background_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1645
+        height: 919
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 621da86bc97242c90800000000000000
+      internalID: -7195582750600277722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defeat remove background_1
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 909
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 836798a959e20ad30800000000000000
+      internalID: 4440600452665013816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defeat remove background_2
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 916
+        width: 37
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88b6d93675a204990800000000000000
+      internalID: -7403871232575313016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defeat remove background_3
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 899
+        width: 7
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ab25324b353105b0800000000000000
+      internalID: -5403979549237761118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defeat remove background_4
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 907
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f11019524a4477a0800000000000000
+      internalID: -6380393123254627855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defeat remove background_5
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 904
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 842cdf78b7deb8d50800000000000000
+      internalID: 6740742382108394056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defeat remove background_6
+      rect:
+        serializedVersion: 2
+        x: 1624
+        y: 737
+        width: 46
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91d047d28267c4d80800000000000000
+      internalID: -8265101301198353127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defeat remove background_7
+      rect:
+        serializedVersion: 2
+        x: 1616
+        y: 332
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a961da04b21bfa30800000000000000
+      internalID: 4250011237839104418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defeat remove background_8
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 281
+        width: 23
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eb7c09e817ec43a0800000000000000
+      internalID: -6679710053122147360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defeat remove background_9
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 291
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2281b4c0f8b10d180800000000000000
+      internalID: -9092737346460510174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defeat remove background_10
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 31
+        width: 43
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a95364c16e66c030800000000000000
+      internalID: 3514617925394979236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defeat remove background_11
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 58
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b193ade3519a1ec70800000000000000
+      internalID: 8998659439176857883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defeat remove background_12
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 48
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88d8e2dc9e5a5f820800000000000000
+      internalID: 2951447554399571336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defeat remove background_13
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 44
+        width: 26
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b69bb2f2a1bb91a10800000000000000
+      internalID: 1880740040538831211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defeat remove background_14
+      rect:
+        serializedVersion: 2
+        x: 1348
+        y: 46
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 507cd9a68ba746110800000000000000
+      internalID: 1253261528797136645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defeat remove background_15
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 39
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1cdc17b4f18f1550800000000000000
+      internalID: 6133764105546030106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defeat remove background_16
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 15
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 461e9862640ff6f70800000000000000
+      internalID: 9182822349316677988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defeat remove background_17
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 26
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c606af33f21dd60c0800000000000000
+      internalID: -4580775245300211604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defeat remove background_18
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 22
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0dc919cc1a187e00800000000000000
+      internalID: 1042612024671587598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: defeat remove background_19
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 33
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64e233d71aaefeb20800000000000000
+      internalID: 3166007042375888454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      defeat remove background_0: -7195582750600277722
+      defeat remove background_1: 4440600452665013816
+      defeat remove background_10: 3514617925394979236
+      defeat remove background_11: 8998659439176857883
+      defeat remove background_12: 2951447554399571336
+      defeat remove background_13: 1880740040538831211
+      defeat remove background_14: 1253261528797136645
+      defeat remove background_15: 6133764105546030106
+      defeat remove background_16: 9182822349316677988
+      defeat remove background_17: -4580775245300211604
+      defeat remove background_18: 1042612024671587598
+      defeat remove background_19: 3166007042375888454
+      defeat remove background_2: -7403871232575313016
+      defeat remove background_3: -5403979549237761118
+      defeat remove background_4: -6380393123254627855
+      defeat remove background_5: 6740742382108394056
+      defeat remove background_6: -8265101301198353127
+      defeat remove background_7: 4250011237839104418
+      defeat remove background_8: -6679710053122147360
+      defeat remove background_9: -9092737346460510174
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

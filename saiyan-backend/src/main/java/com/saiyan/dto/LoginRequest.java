@@ -1,0 +1,18 @@
+package com.saiyan.dto;
+
+import jakarta.validation.constraints.NotBlank;
+import lombok.Getter;
+import lombok.Setter;
+
+/**
+ * DTO nhận dữ liệu đăng nhập từ Unity.
+ */
+@Getter @Setter
+public class LoginRequest {
+
+    @NotBlank(message = "Tên người dùng không được để trống.")
+    private String username;
+
+    @NotBlank(message = "Mật khẩu không được để trống.")
+    private String password;
+}

@@ -1,0 +1,22 @@
+#!/bin/sh
+# ----------------------------------------------------------------------------
+# Licensed to the Apache Software Foundation (ASF)
+# Maven Wrapper Script
+# ----------------------------------------------------------------------------
+# Dùng script này thay vì lệnh "mvn" nếu Maven chưa cài trên máy.
+# Trên Windows dùng: mvnw.cmd
+# Trên Linux/Mac dùng: ./mvnw
+
+set -e
+
+MAVEN_VERSION=3.9.6
+MAVEN_DOWNLOAD_URL="https://archive.apache.org/dist/maven/maven-3/${MAVEN_VERSION}/binaries/apache-maven-${MAVEN_VERSION}-bin.zip"
+MAVEN_HOME="$HOME/.m2/wrapper/dists/apache-maven-${MAVEN_VERSION}"
+
+if [ ! -f "$MAVEN_HOME/bin/mvn" ]; then
+    mkdir -p "$MAVEN_HOME"
+    curl -o /tmp/maven.zip "$MAVEN_DOWNLOAD_URL"
+    unzip -q /tmp/maven.zip -d "$MAVEN_HOME"
+fi
+
+exec "$MAVEN_HOME/apache-maven-${MAVEN_VERSION}/bin/mvn" "$@"
