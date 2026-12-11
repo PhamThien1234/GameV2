@@ -11,13 +11,11 @@ public class AutoAnimatorCreator
         string artFolder = "Assets/Art/Characters/Player";
         string animFolder = "Assets/Animations/Player";
 
-        // Tự động tạo thư mục nếu chưa có
         if (!AssetDatabase.IsValidFolder(animFolder))
         {
             AssetDatabase.CreateFolder("Assets", "Animations");
         }
 
-        // Lấy Animator Controller
         AnimatorController controller = AssetDatabase.LoadAssetAtPath<AnimatorController>(animFolder + "/PlayerController.controller");
         if (controller == null)
         {
@@ -25,7 +23,6 @@ public class AutoAnimatorCreator
             return;
         }
 
-        // Tạo các Animation Clips
         AnimationClip idleClip = CreateClip(artFolder + "/kong-idle.png", animFolder + "/Idle.anim", true);
         AnimationClip walkClip = CreateClip(artFolder + "/kong-walk.png", animFolder + "/Walk.anim", true);
         AnimationClip runClip = CreateClip(artFolder + "/kong-run.png", animFolder + "/Run.anim", true);
@@ -33,10 +30,9 @@ public class AutoAnimatorCreator
         AnimationClip attackClip = CreateClip(artFolder + "/kong-attack.png", animFolder + "/Attack1.anim", false);
         AnimationClip victoryClip = CreateClip(artFolder + "/kong-victory.png", animFolder + "/Victory.anim", false);
         AnimationClip dieClip = CreateClip(artFolder + "/kong-die-fix.png", animFolder + "/Die.anim", false);
-        AnimationClip hitClip = CreateClip(artFolder + "/kong-hurt.png", animFolder + "/Hit.anim", false);
+        AnimationClip hitClip = CreateClip(artFolder + "/kong-stunned.png", animFolder + "/Hit.anim", false);
         AnimationClip skillClip = CreateClip(artFolder + "/kong-skill-fix.png", animFolder + "/kong-skill-fix.anim", false);
         
-        // Tải hoặc tạo clip Skill Hồi Máu (kong-heal-skill-2)
         AnimationClip healClip = AssetDatabase.LoadAssetAtPath<AnimationClip>(animFolder + "/kong-heal-skill-2.anim");
         if (healClip == null)
         {
@@ -49,7 +45,6 @@ public class AutoAnimatorCreator
             return;
         }
 
-        // --- THÊM PARAMETERS NẾU CHƯA CÓ ---
         AddParameter(controller, "Speed", AnimatorControllerParameterType.Float);
         AddParameter(controller, "IsGrounded", AnimatorControllerParameterType.Bool);
         AddParameter(controller, "yVelocity", AnimatorControllerParameterType.Float);
@@ -58,14 +53,11 @@ public class AutoAnimatorCreator
         AddParameter(controller, "IsDead", AnimatorControllerParameterType.Bool);
         AddParameter(controller, "Hurt", AnimatorControllerParameterType.Trigger);
 
-        // --- CÀI ĐẶT STATE MACHINE ---
         AnimatorStateMachine rootStateMachine = controller.layers[0].stateMachine;
 
-        // Xoá các state cũ (nếu có) để làm lại cho sạch
         rootStateMachine.states = new ChildAnimatorState[0];
         rootStateMachine.anyStateTransitions = new AnimatorStateTransition[0];
 
-        // Tạo State mới
         AnimatorState idleState = rootStateMachine.AddState("Idle");
         idleState.motion = idleClip;
         

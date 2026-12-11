@@ -1,0 +1,897 @@
+fileFormatVersion: 2
+guid: 01527ad05b146444c9ca7fda655f3866
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4690082409585738493
+    second: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_0"
+  - first:
+      213: 7442771999869240309
+    second: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_1"
+  - first:
+      213: -104994850825584476
+    second: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_2"
+  - first:
+      213: -2324673918887213756
+    second: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_3"
+  - first:
+      213: -1402884346185898017
+    second: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_4"
+  - first:
+      213: 3806627955633625624
+    second: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_5"
+  - first:
+      213: 4947738896260412932
+    second: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_6"
+  - first:
+      213: -4220714396465981682
+    second: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_7"
+  - first:
+      213: 3723775222696417128
+    second: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_8"
+  - first:
+      213: 964751766032980723
+    second: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_9"
+  - first:
+      213: 5904056908068924688
+    second: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_10"
+  - first:
+      213: 1049042987358617644
+    second: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_11"
+  - first:
+      213: -3252862901268874388
+    second: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_12"
+  - first:
+      213: 1174032913782478519
+    second: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_13"
+  - first:
+      213: 173773346053560741
+    second: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_14"
+  - first:
+      213: 6526501693859250032
+    second: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_15"
+  - first:
+      213: 4839507902755542789
+    second: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_16"
+  - first:
+      213: -8281398127729055150
+    second: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_17"
+  - first:
+      213: -9039472403192707574
+    second: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_18"
+  - first:
+      213: 6911317793175284351
+    second: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_19"
+  - first:
+      213: 322494786113643745
+    second: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_20"
+  - first:
+      213: -5630616387910158674
+    second: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_21"
+  - first:
+      213: 7003154836673575824
+    second: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_22"
+  - first:
+      213: -7013388658345491768
+    second: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_23"
+  - first:
+      213: 6673047732965490791
+    second: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_24"
+  - first:
+      213: -7505229962779330428
+    second: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_25"
+  - first:
+      213: 2001611067890296644
+    second: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_26"
+  - first:
+      213: 1787150156819746629
+    second: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_27"
+  - first:
+      213: 7343796794987785270
+    second: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_28"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_0"
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 0
+        width: 1861
+        height: 709
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df28aa63a15861140800000000000000
+      internalID: 4690082409585738493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_1"
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 691
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f30e6c43b90a4760800000000000000
+      internalID: 7442771999869240309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_2"
+      rect:
+        serializedVersion: 2
+        x: 1301
+        y: 691
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a0cb4d4dbbfa8ef0800000000000000
+      internalID: -104994850825584476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_3"
+      rect:
+        serializedVersion: 2
+        x: 1321
+        y: 679
+        width: 64
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 445cc1e23691dbfd0800000000000000
+      internalID: -2324673918887213756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_4"
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 693
+        width: 27
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd722a4be14f78ce0800000000000000
+      internalID: -1402884346185898017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_5"
+      rect:
+        serializedVersion: 2
+        x: 1438
+        y: 709
+        width: 25
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81a1d9f05fbd3d430800000000000000
+      internalID: 3806627955633625624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_6"
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 674
+        width: 27
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4063cf8df46e9a440800000000000000
+      internalID: 4947738896260412932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_7"
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 655
+        width: 46
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0794446e920d65c0800000000000000
+      internalID: -4220714396465981682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_8"
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 689
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 867983ce5d18da330800000000000000
+      internalID: 3723775222696417128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_9"
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 670
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fa93d6ae9c736d00800000000000000
+      internalID: 964751766032980723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_10"
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 687
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01da3231a7c6fe150800000000000000
+      internalID: 5904056908068924688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_11"
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 677
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2000a7f903fe8e00800000000000000
+      internalID: 1049042987358617644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_12"
+      rect:
+        serializedVersion: 2
+        x: 1516
+        y: 677
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6b72dafc628bd2d0800000000000000
+      internalID: -3252862901268874388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_13"
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 677
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b61f9cf6b00b4010800000000000000
+      internalID: 1174032913782478519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_14"
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 496
+        width: 43
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a914f200fd596200800000000000000
+      internalID: 173773346053560741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_15"
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 530
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07f377036bac29a50800000000000000
+      internalID: 6526501693859250032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_16"
+      rect:
+        serializedVersion: 2
+        x: 1862
+        y: 0
+        width: 299
+        height: 672
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5079077fbc2692340800000000000000
+      internalID: 4839507902755542789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_17"
+      rect:
+        serializedVersion: 2
+        x: 1882
+        y: 484
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25aef119740921d80800000000000000
+      internalID: -8281398127729055150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_18"
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 321
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0680c21eb75d8280800000000000000
+      internalID: -9039472403192707574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_19"
+      rect:
+        serializedVersion: 2
+        x: 2083
+        y: 321
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7aac084aeee9ef50800000000000000
+      internalID: 6911317793175284351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_20"
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 299
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e42830ac4bb97400800000000000000
+      internalID: 322494786113643745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_21"
+      rect:
+        serializedVersion: 2
+        x: 1900
+        y: 256
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea63f1c3a380cd1b0800000000000000
+      internalID: -5630616387910158674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_22"
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 184
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09bbcfa3834303160800000000000000
+      internalID: 7003154836673575824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_23"
+      rect:
+        serializedVersion: 2
+        x: 1816
+        y: 128
+        width: 31
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c2409b7c207bae90800000000000000
+      internalID: -7013388658345491768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_24"
+      rect:
+        serializedVersion: 2
+        x: 1844
+        y: 172
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76042acce8d6b9c50800000000000000
+      internalID: 6673047732965490791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_25"
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 128
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4887beefc1118d790800000000000000
+      internalID: -7505229962779330428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_26"
+      rect:
+        serializedVersion: 2
+        x: 1844
+        y: 128
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 447671849a627cb10800000000000000
+      internalID: 2001611067890296644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_27"
+      rect:
+        serializedVersion: 2
+        x: 2067
+        y: 87
+        width: 38
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54f4681599b3dc810800000000000000
+      internalID: 1787150156819746629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_28"
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 49
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63c26e3a6486ae560800000000000000
+      internalID: 7343796794987785270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_0": 4690082409585738493
+      "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_1": 7442771999869240309
+      "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_10": 5904056908068924688
+      "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_11": 1049042987358617644
+      "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_12": -3252862901268874388
+      "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_13": 1174032913782478519
+      "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_14": 173773346053560741
+      "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_15": 6526501693859250032
+      "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_16": 4839507902755542789
+      "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_17": -8281398127729055150
+      "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_18": -9039472403192707574
+      "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_19": 6911317793175284351
+      "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_2": -104994850825584476
+      "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_20": 322494786113643745
+      "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_21": -5630616387910158674
+      "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_22": 7003154836673575824
+      "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_23": -7013388658345491768
+      "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_24": 6673047732965490791
+      "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_25": -7505229962779330428
+      "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_26": 2001611067890296644
+      "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_27": 1787150156819746629
+      "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_28": 7343796794987785270
+      "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_3": -2324673918887213756
+      "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_4": -1402884346185898017
+      "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_5": 3806627955633625624
+      "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_6": 4947738896260412932
+      "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_7": -4220714396465981682
+      "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_8": 3723775222696417128
+      "Tinh Th\u1EC3 Gai T\xEDm T\u1EEB \u0110\xE1_9": 964751766032980723
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

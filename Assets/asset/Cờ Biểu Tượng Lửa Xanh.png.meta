@@ -1,0 +1,533 @@
+fileFormatVersion: 2
+guid: 34fc18f2abdb75b49b34382cf33ddc7f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2398468984020599266
+    second: "C\u1EDD Bi\u1EC3u T\u01B0\u1EE3ng L\u1EEDa Xanh_0"
+  - first:
+      213: 6890002986517648455
+    second: "C\u1EDD Bi\u1EC3u T\u01B0\u1EE3ng L\u1EEDa Xanh_1"
+  - first:
+      213: -2349953141086464970
+    second: "C\u1EDD Bi\u1EC3u T\u01B0\u1EE3ng L\u1EEDa Xanh_2"
+  - first:
+      213: 3766689591936766743
+    second: "C\u1EDD Bi\u1EC3u T\u01B0\u1EE3ng L\u1EEDa Xanh_3"
+  - first:
+      213: -2915376774070069524
+    second: "C\u1EDD Bi\u1EC3u T\u01B0\u1EE3ng L\u1EEDa Xanh_4"
+  - first:
+      213: -3499951713837164032
+    second: "C\u1EDD Bi\u1EC3u T\u01B0\u1EE3ng L\u1EEDa Xanh_5"
+  - first:
+      213: -9033288853889656148
+    second: "C\u1EDD Bi\u1EC3u T\u01B0\u1EE3ng L\u1EEDa Xanh_6"
+  - first:
+      213: -7147513465550935148
+    second: "C\u1EDD Bi\u1EC3u T\u01B0\u1EE3ng L\u1EEDa Xanh_7"
+  - first:
+      213: -5066599867224453183
+    second: "C\u1EDD Bi\u1EC3u T\u01B0\u1EE3ng L\u1EEDa Xanh_8"
+  - first:
+      213: -8835512797498127877
+    second: "C\u1EDD Bi\u1EC3u T\u01B0\u1EE3ng L\u1EEDa Xanh_9"
+  - first:
+      213: -7940523537511538197
+    second: "C\u1EDD Bi\u1EC3u T\u01B0\u1EE3ng L\u1EEDa Xanh_10"
+  - first:
+      213: -7753829645964337745
+    second: "C\u1EDD Bi\u1EC3u T\u01B0\u1EE3ng L\u1EEDa Xanh_11"
+  - first:
+      213: -8702177576183055709
+    second: "C\u1EDD Bi\u1EC3u T\u01B0\u1EE3ng L\u1EEDa Xanh_12"
+  - first:
+      213: -8770905372928795000
+    second: "C\u1EDD Bi\u1EC3u T\u01B0\u1EE3ng L\u1EEDa Xanh_13"
+  - first:
+      213: -3885190962979295389
+    second: "C\u1EDD Bi\u1EC3u T\u01B0\u1EE3ng L\u1EEDa Xanh_14"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "C\u1EDD Bi\u1EC3u T\u01B0\u1EE3ng L\u1EEDa Xanh_0"
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 0
+        width: 969
+        height: 1528
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1ef8aaaa2de6bed0800000000000000
+      internalID: -2398468984020599266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "C\u1EDD Bi\u1EC3u T\u01B0\u1EE3ng L\u1EEDa Xanh_1"
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 1516
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 744d3c026353e9f50800000000000000
+      internalID: 6890002986517648455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "C\u1EDD Bi\u1EC3u T\u01B0\u1EE3ng L\u1EEDa Xanh_2"
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 1507
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6345aba911a436fd0800000000000000
+      internalID: -2349953141086464970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "C\u1EDD Bi\u1EC3u T\u01B0\u1EE3ng L\u1EEDa Xanh_3"
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 1266
+        width: 115
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7135d822a38f54430800000000000000
+      internalID: 3766689591936766743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "C\u1EDD Bi\u1EC3u T\u01B0\u1EE3ng L\u1EEDa Xanh_4"
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 1423
+        width: 77
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce6112335408a87d0800000000000000
+      internalID: -2915376774070069524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "C\u1EDD Bi\u1EC3u T\u01B0\u1EE3ng L\u1EEDa Xanh_5"
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 1279
+        width: 127
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00a57b5b57cad6fc0800000000000000
+      internalID: -3499951713837164032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "C\u1EDD Bi\u1EC3u T\u01B0\u1EE3ng L\u1EEDa Xanh_6"
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 1358
+        width: 37
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caa5966d5af43a280800000000000000
+      internalID: -9033288853889656148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "C\u1EDD Bi\u1EC3u T\u01B0\u1EE3ng L\u1EEDa Xanh_7"
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 1380
+        width: 13
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49be38a4f5eeecc90800000000000000
+      internalID: -7147513465550935148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "C\u1EDD Bi\u1EC3u T\u01B0\u1EE3ng L\u1EEDa Xanh_8"
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 1373
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cf8b07c342dfa9b0800000000000000
+      internalID: -5066599867224453183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "C\u1EDD Bi\u1EC3u T\u01B0\u1EE3ng L\u1EEDa Xanh_9"
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 1367
+        width: 23
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf9c4b85ce3f16580800000000000000
+      internalID: -8835512797498127877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "C\u1EDD Bi\u1EC3u T\u01B0\u1EE3ng L\u1EEDa Xanh_10"
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 1271
+        width: 46
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be12fffc9e79dc190800000000000000
+      internalID: -7940523537511538197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "C\u1EDD Bi\u1EC3u T\u01B0\u1EE3ng L\u1EEDa Xanh_11"
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 1265
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fad176fb40dd46490800000000000000
+      internalID: -7753829645964337745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "C\u1EDD Bi\u1EC3u T\u01B0\u1EE3ng L\u1EEDa Xanh_12"
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 1141
+        width: 95
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aa3d3fb997ab3780800000000000000
+      internalID: -8702177576183055709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "C\u1EDD Bi\u1EC3u T\u01B0\u1EE3ng L\u1EEDa Xanh_13"
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 606
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88e9308980c774680800000000000000
+      internalID: -8770905372928795000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "C\u1EDD Bi\u1EC3u T\u01B0\u1EE3ng L\u1EEDa Xanh_14"
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 14
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36faf0f5767051ac0800000000000000
+      internalID: -3885190962979295389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "C\u1EDD Bi\u1EC3u T\u01B0\u1EE3ng L\u1EEDa Xanh_0": -2398468984020599266
+      "C\u1EDD Bi\u1EC3u T\u01B0\u1EE3ng L\u1EEDa Xanh_1": 6890002986517648455
+      "C\u1EDD Bi\u1EC3u T\u01B0\u1EE3ng L\u1EEDa Xanh_10": -7940523537511538197
+      "C\u1EDD Bi\u1EC3u T\u01B0\u1EE3ng L\u1EEDa Xanh_11": -7753829645964337745
+      "C\u1EDD Bi\u1EC3u T\u01B0\u1EE3ng L\u1EEDa Xanh_12": -8702177576183055709
+      "C\u1EDD Bi\u1EC3u T\u01B0\u1EE3ng L\u1EEDa Xanh_13": -8770905372928795000
+      "C\u1EDD Bi\u1EC3u T\u01B0\u1EE3ng L\u1EEDa Xanh_14": -3885190962979295389
+      "C\u1EDD Bi\u1EC3u T\u01B0\u1EE3ng L\u1EEDa Xanh_2": -2349953141086464970
+      "C\u1EDD Bi\u1EC3u T\u01B0\u1EE3ng L\u1EEDa Xanh_3": 3766689591936766743
+      "C\u1EDD Bi\u1EC3u T\u01B0\u1EE3ng L\u1EEDa Xanh_4": -2915376774070069524
+      "C\u1EDD Bi\u1EC3u T\u01B0\u1EE3ng L\u1EEDa Xanh_5": -3499951713837164032
+      "C\u1EDD Bi\u1EC3u T\u01B0\u1EE3ng L\u1EEDa Xanh_6": -9033288853889656148
+      "C\u1EDD Bi\u1EC3u T\u01B0\u1EE3ng L\u1EEDa Xanh_7": -7147513465550935148
+      "C\u1EDD Bi\u1EC3u T\u01B0\u1EE3ng L\u1EEDa Xanh_8": -5066599867224453183
+      "C\u1EDD Bi\u1EC3u T\u01B0\u1EE3ng L\u1EEDa Xanh_9": -8835512797498127877
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

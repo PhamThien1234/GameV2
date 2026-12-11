@@ -4,10 +4,7 @@ using System.Text;
 using UnityEngine;
 using UnityEngine.Networking;
 
-/// <summary>
-/// Wrapper UnityWebRequest với manual timeout và try-catch toàn bộ.
-/// Ngăn coroutine bị kill âm thầm trên Android khi HTTP bị chặn.
-/// </summary>
+
 public static class ApiClient
 {
     // ===== POST (không cần token) =====

@@ -1,0 +1,507 @@
+fileFormatVersion: 2
+guid: c4b6b507c585c6c4eb5d5ca143f5324d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2035579710744516585
+    second: Omen-attack_0
+  - first:
+      213: -3927776360478423364
+    second: Omen-attack_1
+  - first:
+      213: -5761424737657321234
+    second: Omen-attack_2
+  - first:
+      213: 1966302530605801464
+    second: Omen-attack_3
+  - first:
+      213: -1323641164696071567
+    second: Omen-attack_4
+  - first:
+      213: 8521557772459932928
+    second: Omen-attack_5
+  - first:
+      213: -471991929440275421
+    second: Omen-attack_6
+  - first:
+      213: 7616094809926792699
+    second: Omen-attack_7
+  - first:
+      213: 4393798477754325745
+    second: Omen-attack_8
+  - first:
+      213: -5495875811861108596
+    second: Omen-attack_9
+  - first:
+      213: 3899791583616350311
+    second: Omen-attack_10
+  - first:
+      213: 79459712580436773
+    second: Omen-attack_11
+  - first:
+      213: -7750165264743152496
+    second: Omen-attack_12
+  - first:
+      213: -51478750286508056
+    second: Omen-attack_13
+  - first:
+      213: -1942727023992026415
+    second: Omen-attack_14
+  - first:
+      213: 2970160277615894253
+    second: Omen-attack_15
+  - first:
+      213: 8427832267130581691
+    second: Omen-attack_16
+  - first:
+      213: 6288137099792094083
+    second: Omen-attack_17
+  - first:
+      213: 392959267093413677
+    second: Omen-attack_18
+  - first:
+      213: -1584401421893433473
+    second: Omen-attack_19
+  - first:
+      213: 4083929854574626423
+    second: Omen-attack_20
+  - first:
+      213: -3264529539678869531
+    second: Omen-attack_21
+  - first:
+      213: -664495789646794540
+    second: Omen-attack_22
+  - first:
+      213: 2297350537325696220
+    second: Omen-attack_23
+  - first:
+      213: 7132445387790924079
+    second: Omen-attack_24
+  - first:
+      213: -2693520293832972745
+    second: Omen-attack_25
+  - first:
+      213: 285123339049115812
+    second: Omen-attack_26
+  - first:
+      213: -8999256978299379367
+    second: Omen-attack_27
+  - first:
+      213: 8794395046572445016
+    second: Omen-attack_28
+  - first:
+      213: 661698792986212211
+    second: Omen-attack_29
+  - first:
+      213: 8365653775054498960
+    second: Omen-attack_30
+  - first:
+      213: 1156106676857114659
+    second: Omen-attack_31
+  - first:
+      213: 5275574261023259194
+    second: Omen-attack_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Omen-attack_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1114
+        width: 511
+        height: 556
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 718a41db90b20c3e0800000000000000
+      internalID: -2035579710744516585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omen-attack_1
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 1114
+        width: 511
+        height: 556
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb6c18cd53cbd79c0800000000000000
+      internalID: -3927776360478423364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omen-attack_2
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 1114
+        width: 511
+        height: 556
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee889c7f9be4b00b0800000000000000
+      internalID: -5761424737657321234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omen-attack_3
+      rect:
+        serializedVersion: 2
+        x: 1533
+        y: 1114
+        width: 511
+        height: 556
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ffd5b1dbb5b94b10800000000000000
+      internalID: 1966302530605801464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omen-attack_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 558
+        width: 511
+        height: 556
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 172d438af5b71ade0800000000000000
+      internalID: -1323641164696071567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omen-attack_5
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 558
+        width: 511
+        height: 556
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00d717815a7a24670800000000000000
+      internalID: 8521557772459932928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omen-attack_6
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 558
+        width: 511
+        height: 556
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3247cd447d52379f0800000000000000
+      internalID: -471991929440275421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omen-attack_7
+      rect:
+        serializedVersion: 2
+        x: 1533
+        y: 558
+        width: 511
+        height: 556
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf5f169b0edc1b960800000000000000
+      internalID: 7616094809926792699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omen-attack_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 511
+        height: 556
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fad239af68e9fc30800000000000000
+      internalID: 4393798477754325745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omen-attack_9
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 2
+        width: 511
+        height: 556
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c886b58411abab3b0800000000000000
+      internalID: -5495875811861108596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omen-attack_10
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 2
+        width: 511
+        height: 556
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 768b28788c7de1630800000000000000
+      internalID: 3899791583616350311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Omen-attack_11
+      rect:
+        serializedVersion: 2
+        x: 1533
+        y: 2
+        width: 511
+        height: 556
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 523cf46003c4a1100800000000000000
+      internalID: 79459712580436773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 17777143ef1491e418b7d0c4909c5f6c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":3.0},"gridSpriteSize":{"x":511.0,"y":556.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Omen-attack_0: -2035579710744516585
+      Omen-attack_1: -3927776360478423364
+      Omen-attack_10: 3899791583616350311
+      Omen-attack_11: 79459712580436773
+      Omen-attack_2: -5761424737657321234
+      Omen-attack_3: 1966302530605801464
+      Omen-attack_4: -1323641164696071567
+      Omen-attack_5: 8521557772459932928
+      Omen-attack_6: -471991929440275421
+      Omen-attack_7: 7616094809926792699
+      Omen-attack_8: 4393798477754325745
+      Omen-attack_9: -5495875811861108596
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

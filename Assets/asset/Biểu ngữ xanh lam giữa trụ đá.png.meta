@@ -1,0 +1,637 @@
+fileFormatVersion: 2
+guid: ce487970f085e2641b8a4d3f8224462f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -663178671687742573
+    second: "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_0"
+  - first:
+      213: 6379377363292077097
+    second: "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_1"
+  - first:
+      213: -1250919714373813224
+    second: "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_2"
+  - first:
+      213: 2701171814636445010
+    second: "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_3"
+  - first:
+      213: 733768214149694220
+    second: "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_4"
+  - first:
+      213: 626719178361735347
+    second: "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_5"
+  - first:
+      213: 7432237963238920189
+    second: "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_6"
+  - first:
+      213: 8215758670452599983
+    second: "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_7"
+  - first:
+      213: -5553601762201957210
+    second: "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_8"
+  - first:
+      213: -2515070368812058566
+    second: "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_9"
+  - first:
+      213: -1626241764791785551
+    second: "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_10"
+  - first:
+      213: -6354760262134992845
+    second: "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_11"
+  - first:
+      213: 7255456826263558012
+    second: "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_12"
+  - first:
+      213: -4592117070851239323
+    second: "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_13"
+  - first:
+      213: -5929157501396411397
+    second: "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_14"
+  - first:
+      213: 6147773245211718606
+    second: "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_15"
+  - first:
+      213: -1695400601921789739
+    second: "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_16"
+  - first:
+      213: -7880218061202641871
+    second: "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_17"
+  - first:
+      213: 5679441437658687528
+    second: "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_18"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1517
+        height: 1008
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39bcf63038aebc6f0800000000000000
+      internalID: -663178671687742573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_1"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 743
+        width: 61
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92c313b99e9188850800000000000000
+      internalID: 6379377363292077097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_2"
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 797
+        width: 36
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81c373eb527d3aee0800000000000000
+      internalID: -1250919714373813224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_3"
+      rect:
+        serializedVersion: 2
+        x: 1406
+        y: 755
+        width: 109
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25dd3b8347d7c7520800000000000000
+      internalID: 2701171814636445010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_4"
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 587
+        width: 29
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c038dd79d4ede2a00800000000000000
+      internalID: 733768214149694220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_5"
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 623
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b80d20b5cd82b800800000000000000
+      internalID: 626719178361735347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_6"
+      rect:
+        serializedVersion: 2
+        x: 1473
+        y: 609
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dff4705cc0d942760800000000000000
+      internalID: 7432237963238920189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_7"
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 560
+        width: 39
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faca9a85bfc340270800000000000000
+      internalID: 8215758670452599983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_8"
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 519
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ac08fb1f94ade2b0800000000000000
+      internalID: -5553601762201957210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_9"
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 522
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a38b8d133dca81dd0800000000000000
+      internalID: -2515070368812058566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_10"
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 527
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b76eaa2bbd6e69e0800000000000000
+      internalID: -1626241764791785551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_11"
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 252
+        width: 51
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 330fca6e53b5fc7a0800000000000000
+      internalID: -6354760262134992845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_12"
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 239
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c775f9cda8f80b460800000000000000
+      internalID: 7255456826263558012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_13"
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 151
+        width: 67
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56297e8aad58540c0800000000000000
+      internalID: -4592117070851239323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_14"
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 187
+        width: 45
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfb9cef9aa667bda0800000000000000
+      internalID: -5929157501396411397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_15"
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 219
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec3be78b137415550800000000000000
+      internalID: 6147773245211718606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_16"
+      rect:
+        serializedVersion: 2
+        x: 1432
+        y: 121
+        width: 71
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d0e77a922ab878e0800000000000000
+      internalID: -1695400601921789739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_17"
+      rect:
+        serializedVersion: 2
+        x: 1458
+        y: 191
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13c266dac67d3a290800000000000000
+      internalID: -7880218061202641871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_18"
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 15
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 828a74685ed61de40800000000000000
+      internalID: 5679441437658687528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_0": -663178671687742573
+      "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_1": 6379377363292077097
+      "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_10": -1626241764791785551
+      "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_11": -6354760262134992845
+      "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_12": 7255456826263558012
+      "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_13": -4592117070851239323
+      "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_14": -5929157501396411397
+      "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_15": 6147773245211718606
+      "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_16": -1695400601921789739
+      "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_17": -7880218061202641871
+      "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_18": 5679441437658687528
+      "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_2": -1250919714373813224
+      "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_3": 2701171814636445010
+      "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_4": 733768214149694220
+      "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_5": 626719178361735347
+      "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_6": 7432237963238920189
+      "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_7": 8215758670452599983
+      "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_8": -5553601762201957210
+      "Bi\u1EC3u ng\u1EEF xanh lam gi\u1EEFa tr\u1EE5 \u0111\xE1_9": -2515070368812058566
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

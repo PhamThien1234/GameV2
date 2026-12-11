@@ -1,0 +1,1963 @@
+fileFormatVersion: 2
+guid: b95d03e3e2e95064f8b00550714b8418
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1296357447731295756
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_0"
+  - first:
+      213: 2119787195174267319
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_1"
+  - first:
+      213: -2977145570284920705
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_2"
+  - first:
+      213: 1738045362032672581
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_3"
+  - first:
+      213: 5747841120369756704
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_4"
+  - first:
+      213: 3611309855690960703
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_5"
+  - first:
+      213: -1382775977935676021
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_6"
+  - first:
+      213: -8131903719133659454
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_7"
+  - first:
+      213: 1602835484908380436
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_8"
+  - first:
+      213: 7922742575555556277
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_9"
+  - first:
+      213: 3317889818093504763
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_10"
+  - first:
+      213: 1161868099706433595
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_11"
+  - first:
+      213: -5577823065081269673
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_12"
+  - first:
+      213: -5164971619000413897
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_13"
+  - first:
+      213: 8985539850447068819
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_14"
+  - first:
+      213: -8539189264510056523
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_15"
+  - first:
+      213: 5248425202552913195
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_16"
+  - first:
+      213: -2197018878392968097
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_17"
+  - first:
+      213: 4304796268124902732
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_18"
+  - first:
+      213: 8955383119393921965
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_19"
+  - first:
+      213: -2867672974790780745
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_20"
+  - first:
+      213: -8025644129494770221
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_21"
+  - first:
+      213: 2451053520940973773
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_22"
+  - first:
+      213: 446231823734888166
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_23"
+  - first:
+      213: 6243958633008104444
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_24"
+  - first:
+      213: -5227103006050935649
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_25"
+  - first:
+      213: 4702864778562887191
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_26"
+  - first:
+      213: -2905186913196355979
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_27"
+  - first:
+      213: -2791738234158481991
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_28"
+  - first:
+      213: -5079489952707623684
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_29"
+  - first:
+      213: 2126850191549254151
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_30"
+  - first:
+      213: -2856287272449167665
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_31"
+  - first:
+      213: -423571271682137425
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_32"
+  - first:
+      213: 7169686513242184068
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_33"
+  - first:
+      213: -2429256186787524357
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_34"
+  - first:
+      213: 3166498881345549476
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_35"
+  - first:
+      213: -5163398671575899834
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_36"
+  - first:
+      213: -6045073086529865353
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_37"
+  - first:
+      213: 847592632913372759
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_38"
+  - first:
+      213: -3020134505362825974
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_39"
+  - first:
+      213: 77106071580554065
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_40"
+  - first:
+      213: -4322403976646954049
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_41"
+  - first:
+      213: 6083160728140269538
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_42"
+  - first:
+      213: -2060657011385096020
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_43"
+  - first:
+      213: 3490164081047623990
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_44"
+  - first:
+      213: -5543275478657854694
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_45"
+  - first:
+      213: -403823851491742096
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_46"
+  - first:
+      213: 3378261859445759768
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_47"
+  - first:
+      213: 2244048865839488672
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_48"
+  - first:
+      213: -2386877039170860394
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_49"
+  - first:
+      213: -7649098767894196874
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_50"
+  - first:
+      213: 1535365669448262739
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_51"
+  - first:
+      213: -9128058496918429213
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_52"
+  - first:
+      213: -3097153059738731090
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_53"
+  - first:
+      213: -3744072902071009201
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_54"
+  - first:
+      213: -5036245570497848067
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_55"
+  - first:
+      213: 6766918235877417505
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_56"
+  - first:
+      213: -755008910692841203
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_57"
+  - first:
+      213: -1494118286430480387
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_58"
+  - first:
+      213: 6569518360764779471
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_59"
+  - first:
+      213: 1912352844847555045
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_60"
+  - first:
+      213: 1358196219913227626
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_61"
+  - first:
+      213: 5875352933390145592
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_62"
+  - first:
+      213: -334822997540195543
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_63"
+  - first:
+      213: -954534644534119203
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_64"
+  - first:
+      213: -3790860296695595785
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_65"
+  - first:
+      213: -6482815013207473574
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_66"
+  - first:
+      213: -4536157101912287206
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_67"
+  - first:
+      213: -8697955203869766435
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_68"
+  - first:
+      213: 6694147095172831904
+    second: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_69"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_0"
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 802
+        width: 29
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f94b0a05c9620ee0800000000000000
+      internalID: -1296357447731295756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_1"
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 810
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b9a8cf093ffa6d10800000000000000
+      internalID: 2119787195174267319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_2"
+      rect:
+        serializedVersion: 2
+        x: 1638
+        y: 802
+        width: 45
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f702a8e90ed0fa6d0800000000000000
+      internalID: -2977145570284920705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_3"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1885
+        height: 805
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54ff8775c07ce1810800000000000000
+      internalID: 1738045362032672581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_4"
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 782
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02ac50dab0f64cf40800000000000000
+      internalID: 5747841120369756704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_5"
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 786
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3fa3522e23fd1230800000000000000
+      internalID: 3611309855690960703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_6"
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 780
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8d533703946fcce0800000000000000
+      internalID: -1382775977935676021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_7"
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 776
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ce3c51f6aca52f80800000000000000
+      internalID: -8131903719133659454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_8"
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 777
+        width: 8
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 411ea5f916a6e3610800000000000000
+      internalID: 1602835484908380436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_9"
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 605
+        width: 130
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b33ade556c33fd60800000000000000
+      internalID: 7922742575555556277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_10"
+      rect:
+        serializedVersion: 2
+        x: 1478
+        y: 773
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf8495be5338b0e20800000000000000
+      internalID: 3317889818093504763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_11"
+      rect:
+        serializedVersion: 2
+        x: 1826
+        y: 697
+        width: 77
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b303cde71e8cf1010800000000000000
+      internalID: 1161868099706433595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_12"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 455
+        width: 65
+        height: 320
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 752b9d199779792b0800000000000000
+      internalID: -5577823065081269673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_13"
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 768
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 731918e7da55258b0800000000000000
+      internalID: -5164971619000413897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_14"
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 770
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39e9305f2ec03bc70800000000000000
+      internalID: 8985539850447068819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_15"
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 647
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b78c034b94be7980800000000000000
+      internalID: -8539189264510056523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_16"
+      rect:
+        serializedVersion: 2
+        x: 1832
+        y: 621
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2dbf541ae626d840800000000000000
+      internalID: 5248425202552913195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_17"
+      rect:
+        serializedVersion: 2
+        x: 1837
+        y: 617
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5c5f8c68fe9281e0800000000000000
+      internalID: -2197018878392968097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_18"
+      rect:
+        serializedVersion: 2
+        x: 1852
+        y: 573
+        width: 55
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c451308e565bdbb30800000000000000
+      internalID: 4304796268124902732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_19"
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 599
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dab110bdf79e74c70800000000000000
+      internalID: 8955383119393921965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_20"
+      rect:
+        serializedVersion: 2
+        x: 1815
+        y: 585
+        width: 40
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b89b9d7f9af338d0800000000000000
+      internalID: -2867672974790780745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_21"
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 493
+        width: 33
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ddd3c79f2f2f9090800000000000000
+      internalID: -8025644129494770221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_22"
+      rect:
+        serializedVersion: 2
+        x: 1852
+        y: 557
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dce3829e034e30220800000000000000
+      internalID: 2451053520940973773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_23"
+      rect:
+        serializedVersion: 2
+        x: 1860
+        y: 557
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e6513dba75513600800000000000000
+      internalID: 446231823734888166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_24"
+      rect:
+        serializedVersion: 2
+        x: 1862
+        y: 402
+        width: 58
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf38ea87b4ff6a650800000000000000
+      internalID: 6243958633008104444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_25"
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 517
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9c15f7a2899577b0800000000000000
+      internalID: -5227103006050935649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_26"
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 439
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71edfe8699ee34140800000000000000
+      internalID: 4702864778562887191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_27"
+      rect:
+        serializedVersion: 2
+        x: 1846
+        y: 455
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57e41d015e3bea7d0800000000000000
+      internalID: -2905186913196355979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_28"
+      rect:
+        serializedVersion: 2
+        x: 1864
+        y: 449
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bd7b170ed0c149d0800000000000000
+      internalID: -2791738234158481991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_29"
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 422
+        width: 26
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf442b0ecc60289b0800000000000000
+      internalID: -5079489952707623684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_30"
+      rect:
+        serializedVersion: 2
+        x: 1830
+        y: 437
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70ac3cd0bf6148d10800000000000000
+      internalID: 2126850191549254151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_31"
+      rect:
+        serializedVersion: 2
+        x: 1822
+        y: 366
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcea235ebdd6c58d0800000000000000
+      internalID: -2856287272449167665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_32"
+      rect:
+        serializedVersion: 2
+        x: 1864
+        y: 342
+        width: 47
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa2635e2c2c2f1af0800000000000000
+      internalID: -423571271682137425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_33"
+      rect:
+        serializedVersion: 2
+        x: 1760
+        y: 157
+        width: 141
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48995bca5e7df7360800000000000000
+      internalID: 7169686513242184068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_34"
+      rect:
+        serializedVersion: 2
+        x: 1880
+        y: 294
+        width: 35
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf01c1e6e5c894ed0800000000000000
+      internalID: -2429256186787524357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_35"
+      rect:
+        serializedVersion: 2
+        x: 1880
+        y: 259
+        width: 25
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a4f54ca4f9a1fb20800000000000000
+      internalID: 3166498881345549476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_36"
+      rect:
+        serializedVersion: 2
+        x: 1896
+        y: 280
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 641aefad34ce758b0800000000000000
+      internalID: -5163398671575899834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_37"
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 260
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 779fc145e069b1ca0800000000000000
+      internalID: -6045073086529865353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_38"
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 215
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7562a07420143cb00800000000000000
+      internalID: 847592632913372759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_39"
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 178
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0dd2f13ba35616d0800000000000000
+      internalID: -3020134505362825974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_40"
+      rect:
+        serializedVersion: 2
+        x: 1867
+        y: 149
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 153b596409fe11100800000000000000
+      internalID: 77106071580554065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_41"
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 63
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb3f83cfb7cb304c0800000000000000
+      internalID: -4322403976646954049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_42"
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 47
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e74868c37abb6450800000000000000
+      internalID: 6083160728140269538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_43"
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 55
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca82970bd531763e0800000000000000
+      internalID: -2060657011385096020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_44"
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 17
+        width: 33
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 639dba27dbd8f6030800000000000000
+      internalID: 3490164081047623990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_45"
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 50
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a13177a52545213b0800000000000000
+      internalID: -5543275478657854694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_46"
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 33
+        width: 9
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07e210cb854556af0800000000000000
+      internalID: -403823851491742096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_47"
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 47
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81fd38a234ff1ee20800000000000000
+      internalID: 3378261859445759768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_48"
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 15
+        width: 45
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ae1bf2dd86742f10800000000000000
+      internalID: 2244048865839488672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_49"
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 47
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69a4fa5aafb10eed0800000000000000
+      internalID: -2386877039170860394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_50"
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 33
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67dc9cf7231f8d590800000000000000
+      internalID: -7649098767894196874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_51"
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 33
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3542bcf01f6be4510800000000000000
+      internalID: 1535365669448262739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_52"
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 33
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e1e03ad82f925180800000000000000
+      internalID: -9128058496918429213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_53"
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 31
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ead324b93b3b405d0800000000000000
+      internalID: -3097153059738731090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_54"
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 25
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4044e258816a0cc0800000000000000
+      internalID: -3744072902071009201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_55"
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 29
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfc57d83659ab1ab0800000000000000
+      internalID: -5036245570497848067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_56"
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 19
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1222699684ce8ed50800000000000000
+      internalID: 6766918235877417505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_57"
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 15
+        width: 57
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0906eb556ba585f0800000000000000
+      internalID: -755008910692841203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_58"
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 31
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df755eca553d34be0800000000000000
+      internalID: -1494118286430480387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_59"
+      rect:
+        serializedVersion: 2
+        x: 1474
+        y: 14
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcb8ace642e9b2b50800000000000000
+      internalID: 6569518360764779471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_60"
+      rect:
+        serializedVersion: 2
+        x: 1502
+        y: 31
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e1a852c7ca0a8a10800000000000000
+      internalID: 1912352844847555045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_61"
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 33
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6dc437144849d210800000000000000
+      internalID: 1358196219913227626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_62"
+      rect:
+        serializedVersion: 2
+        x: 1789
+        y: 37
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 838d4cc2d52798150800000000000000
+      internalID: 5875352933390145592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_63"
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 21
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9233cf8f1487a5bf0800000000000000
+      internalID: -334822997540195543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_64"
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 13
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd47db25ccfc0c2f0800000000000000
+      internalID: -954534644534119203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_65"
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 17
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fcb35e15a8246bc0800000000000000
+      internalID: -3790860296695595785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_66"
+      rect:
+        serializedVersion: 2
+        x: 1584
+        y: 15
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a520339c71a6806a0800000000000000
+      internalID: -6482815013207473574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_67"
+      rect:
+        serializedVersion: 2
+        x: 1606
+        y: 17
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a18172f36255c01c0800000000000000
+      internalID: -4536157101912287206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_68"
+      rect:
+        serializedVersion: 2
+        x: 1682
+        y: 19
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddc051963d7aa4780800000000000000
+      internalID: -8697955203869766435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_69"
+      rect:
+        serializedVersion: 2
+        x: 1688
+        y: 17
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aa5df1e05366ec50800000000000000
+      internalID: 6694147095172831904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_0": -1296357447731295756
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_1": 2119787195174267319
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_10": 3317889818093504763
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_11": 1161868099706433595
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_12": -5577823065081269673
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_13": -5164971619000413897
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_14": 8985539850447068819
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_15": -8539189264510056523
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_16": 5248425202552913195
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_17": -2197018878392968097
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_18": 4304796268124902732
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_19": 8955383119393921965
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_2": -2977145570284920705
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_20": -2867672974790780745
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_21": -8025644129494770221
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_22": 2451053520940973773
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_23": 446231823734888166
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_24": 6243958633008104444
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_25": -5227103006050935649
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_26": 4702864778562887191
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_27": -2905186913196355979
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_28": -2791738234158481991
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_29": -5079489952707623684
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_3": 1738045362032672581
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_30": 2126850191549254151
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_31": -2856287272449167665
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_32": -423571271682137425
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_33": 7169686513242184068
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_34": -2429256186787524357
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_35": 3166498881345549476
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_36": -5163398671575899834
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_37": -6045073086529865353
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_38": 847592632913372759
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_39": -3020134505362825974
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_4": 5747841120369756704
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_40": 77106071580554065
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_41": -4322403976646954049
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_42": 6083160728140269538
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_43": -2060657011385096020
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_44": 3490164081047623990
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_45": -5543275478657854694
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_46": -403823851491742096
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_47": 3378261859445759768
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_48": 2244048865839488672
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_49": -2386877039170860394
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_5": 3611309855690960703
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_50": -7649098767894196874
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_51": 1535365669448262739
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_52": -9128058496918429213
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_53": -3097153059738731090
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_54": -3744072902071009201
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_55": -5036245570497848067
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_56": 6766918235877417505
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_57": -755008910692841203
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_58": -1494118286430480387
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_59": 6569518360764779471
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_6": -1382775977935676021
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_60": 1912352844847555045
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_61": 1358196219913227626
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_62": 5875352933390145592
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_63": -334822997540195543
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_64": -954534644534119203
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_65": -3790860296695595785
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_66": -6482815013207473574
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_67": -4536157101912287206
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_68": -8697955203869766435
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_69": 6694147095172831904
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_7": -8131903719133659454
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_8": 1602835484908380436
+      "H\xE0ng r\xE0o xanh v\u1EDBi d\u1EA3i c\u1EDD cong_9": 7922742575555556277
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

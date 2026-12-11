@@ -9,6 +9,7 @@ public class GameSessionTracker : MonoBehaviour
     private bool  _sessionStarted = false;
     private bool  _winRecorded    = false;
 
+    private int _previousDurationSeconds = 0;
     private void Awake()
     {
         if (Instance != null && Instance != this)
@@ -19,17 +20,53 @@ public class GameSessionTracker : MonoBehaviour
         Instance = this;
     }
 
+
     private void Start()
     {
         _sessionStartTime = Time.time;
-        _sessionStarted   = true;
-        _winRecorded      = false;
+        _sessionStarted = true;
+        _winRecorded = false;
 
+        _previousDurationSeconds = 0;
+
+        // Kiểm tra Continue Game
+        if (GameSaveManager.Instance != null &&
+            GameSaveManager.Instance.IsRestoringGame)
+        {
+            PlayerProgressData data =
+                GameSaveManager.Instance.LoadedProgress;
+
+            _previousDurationSeconds =
+                Mathf.Max(0, data.sessionDurationSeconds);
+
+            Debug.Log(
+                "[GameSessionTracker] Tiếp tục ván cũ. "
+                + "Thời gian đã chơi: "
+                + _previousDurationSeconds + "s"
+            );
+
+            // Không tăng playCount
+            return;
+        }
+
+        // Chỉ gọi API khi bắt đầu ván mới
         StartCoroutine(GameNetworkService.StartSession(
-            onSuccess: () => Debug.Log("[GameSessionTracker] Bắt đầu ván — đã ghi lên server."),
-            onError:   (err) => Debug.LogWarning("[GameSessionTracker] Không ghi được start-session: " + err)
+            onSuccess: () =>
+            {
+                Debug.Log(
+                    "[GameSessionTracker] Bắt đầu ván mới."
+                );
+            },
+
+            onError: (err) =>
+            {
+                Debug.LogWarning(
+                    "[GameSessionTracker] Start session lỗi: " + err
+                );
+            }
         ));
     }
+
 
     public void RecordVictory()
     {
@@ -41,9 +78,7 @@ public class GameSessionTracker : MonoBehaviour
 
         _winRecorded = true;
 
-        int durationSeconds = _sessionStarted
-            ? Mathf.Max(30, Mathf.FloorToInt(Time.time - _sessionStartTime))
-            : 30;
+        int durationSeconds = Mathf.Max(30,GetCurrentSessionSeconds());
 
         Debug.Log($"[GameSessionTracker] Boss đã chết! Thời gian ván: {durationSeconds}s. Gửi lên server...");
 
@@ -63,9 +98,17 @@ public class GameSessionTracker : MonoBehaviour
         ));
     }
 
+
     public int GetCurrentSessionSeconds()
     {
-        if (!_sessionStarted) return 0;
-        return Mathf.FloorToInt(Time.time - _sessionStartTime);
+        if (!_sessionStarted)
+            return _previousDurationSeconds;
+
+        int currentDuration = Mathf.FloorToInt(
+            Time.time - _sessionStartTime
+        );
+
+        return _previousDurationSeconds + currentDuration;
     }
+
 }

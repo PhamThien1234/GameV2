@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.Events;
 
 public class PlayerStats : MonoBehaviour
@@ -27,13 +28,33 @@ public class PlayerStats : MonoBehaviour
     public UnityEvent OnPlayerRespawn;
     public UnityEvent OnPlayerDefeat;
 
+
     private void Start()
     {
+        // Giữ vị trí Spawn mặc định để hồi sinh
         startPosition = transform.position;
+
         currentHP = maxHP;
         currentMana = maxMana;
+
         IsDead = false;
         deathCount = 0;
+
+        // Kiểm tra người chơi có đang Continue Game không
+        if (GameSaveManager.Instance != null)
+        {
+            PlayerProgressData data =
+                GameSaveManager.Instance.LoadedProgress;
+
+            if (data != null &&
+                data.sceneName == SceneManager.GetActiveScene().name)
+            {
+                RestoreProgress(data);
+                return;
+            }
+        }
+
+        // Khởi tạo bình thường khi New Game
         OnHPChanged?.Invoke(currentHP, maxHP);
         OnManaChanged?.Invoke(currentMana, maxMana);
     }
@@ -163,4 +184,97 @@ public class PlayerStats : MonoBehaviour
 
         Debug.Log("Nhân vật đã hồi sinh!");
     }
+
+    // ===== LẤY DỮ LIỆU TIẾN TRÌNH =====
+
+    public PlayerProgressData CaptureProgress()
+    {
+        Vector3 position = transform.position;
+
+        return new PlayerProgressData
+        {
+            sceneName = SceneManager.GetActiveScene().name,
+
+            positionX = position.x,
+            positionY = position.y,
+            positionZ = position.z,
+
+            currentHP = this.currentHP,
+            currentMana = this.currentMana,
+
+            level = this.level,
+            currentEXP = this.currentEXP,
+
+            deathCount = this.deathCount
+        };
+    }
+
+    // ===== KHÔI PHỤC TIẾN TRÌNH =====
+
+    public void RestoreProgress(PlayerProgressData data)
+    {
+        if (data == null)
+            return;
+
+        if (data.sceneName != SceneManager.GetActiveScene().name)
+            return;
+
+        // Khôi phục vị trí
+        Vector3 savedPosition = new Vector3(
+            data.positionX,
+            data.positionY,
+            data.positionZ
+        );
+
+        transform.position = savedPosition;
+
+        Rigidbody2D rb = GetComponent<Rigidbody2D>();
+
+        if (rb != null)
+        {
+            rb.position = new Vector2(
+                savedPosition.x,
+                savedPosition.y
+            );
+
+            rb.linearVelocity = Vector2.zero;
+            rb.angularVelocity = 0f;
+        }
+
+        // Khôi phục chỉ số
+        currentHP = Mathf.Clamp(data.currentHP, 1, maxHP);
+
+        currentMana = Mathf.Clamp(
+            data.currentMana, 0, maxMana
+        );
+
+        level = Mathf.Max(1, data.level);
+        currentEXP = Mathf.Max(0, data.currentEXP);
+
+        deathCount = Mathf.Max(0, data.deathCount);
+
+        IsDead = false;
+
+        manaRegenTimer = 0f;
+
+        GetComponent<Animator>()?.SetBool("IsDead", false);
+
+        // Cập nhật giao diện HP và Mana
+        OnHPChanged?.Invoke(currentHP, maxHP);
+        OnManaChanged?.Invoke(currentMana, maxMana);
+
+        Debug.Log(
+            "[PlayerStats] Khôi phục vị trí: " + savedPosition
+        );
+
+        Debug.Log(
+            "[PlayerStats] HP: " + currentHP
+            + " | Mana: " + currentMana
+            + " | Level: " + level
+            + " | EXP: " + currentEXP
+            + " | Death: " + deathCount
+        );
+    }
+
+
 }
